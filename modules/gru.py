@@ -3,6 +3,9 @@ import torch.nn as nn
 import torch.nn.functional as F
 
 class GRUBlock(nn.Module):
+    """
+    Gated Recurrent Unit (GRU) block.
+    """
     def __init__(self, x_dim, h_dim):
         super().__init__()
 

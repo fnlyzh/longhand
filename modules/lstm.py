@@ -4,7 +4,7 @@ import torch.nn.functional as F
 
 class LSTMBlock(nn.Module):
     """
-    A single Long-Short Term Memory (LSTM) Block.
+    Long-Short Term Memory (LSTM) block.
     """
     def __init__(self, x_dim, h_dim):
         super().__init__()
